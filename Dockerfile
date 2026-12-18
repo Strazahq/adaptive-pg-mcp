@@ -4,7 +4,7 @@
 
 # The build stage runs on the platform of the builder and cross-compiles for
 # the target, so a multi-platform build needs no emulation.
-FROM --platform=$BUILDPLATFORM golang:1.27.3-alpine3.24@sha256:d200d2dd76b03a99b52651fd1325aff7dcd35422c35c01bac56571b0507f3deb AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 ARG TARGETOS
 ARG TARGETARCH
 # VERSION is what the server reports as its version. Empty leaves (devel).
